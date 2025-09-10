@@ -1,0 +1,237 @@
+body {
+    margin: 0 auto;
+}
+
+style #acceuil {
+    background-color: blue
+}
+
+.top {
+    background-color: aqua;
+    background-size: cover;
+    height: 80vh;
+    margin-top: -25px;
+
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    gap: 270px;
+    align-items: center;
+
+
+}
+
+.nom {
+    color: blue;
+
+}
+
+.header img {
+    width: 150px;
+}
+
+.nav {
+    display: flex;
+    list-style: none;
+
+}
+
+.nav a {
+    text-decoration: none;
+}
+
+.nav li {
+    text-decoration: none;
+    font-family: Arial;
+    font-weight: bold;
+    transition: 0, 4s ease-in-out;
+    display: inline-block;
+    margin: 1rem;
+    color: white;
+}
+
+.nav li a:hover {
+    color: yellow;
+}
+
+.Discutons:hover {
+    color: yellow;
+}
+
+.page {
+    padding: 10px 50px;
+}
+
+.cv {
+    background-color: black;
+    color: white;
+}
+
+.cv:hover {
+    color: yellow;
+}
+
+.port {
+    background-color: white;
+}
+
+.doite {
+    width: 900%;
+    float: right;
+}
+
+.port:hover {
+    background-color: yellow;
+}
+
+#apropos {
+    text-align: center;
+    margin-top: -25px;
+    background-color: black;
+    color: white;
+    font-style: oblique;
+    top: 80px;
+}
+
+.ima1 {}
+
+.Service {
+    text-align: center;
+}
+
+#année {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+}
+
+.expérience {
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+}
+
+#réalisé {
+    background-color: aqua;
+}
+
+.compétence {
+    text-align: center;
+
+}
+
+#compte {
+    text-align: center;
+    display: grid;
+    grid-template-columns: 35% 60%;
+}
+
+
+
+.temoin {
+    text-align: center;
+    background-color: aqua;
+}
+
+#appel {
+    text-align: center;
+    display: grid;
+    grid-template-columns: 35% 60% 35%;
+}
+
+
+
+#form {
+
+
+    position: absolute;
+    top: 2200px;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+#form input {
+    width: 240px;
+    height: 35px;
+    background-color: aliceblue;
+    border-bottom: 1px solid #ff7230;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    color: rgb(42, 177, 93);
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    font-family: sans-serif;
+}
+
+#for input:focus {
+    outline: none;
+}
+
+::placeholder {
+    color: rgb(158, 158, 15);
+    font-family: Arial;
+}
+
+.btn {
+    width: 120px;
+    height: 30px;
+    color: white;
+    background: black;
+    border: none;
+    margin-top: 30px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    transition: 0.4s ease;
+}
+
+.btn :hover {
+    background: white;
+    color: orange;
+
+}
+
+.btn a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+#form .link {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    padding-top: 20px;
+}
+
+.realisation {
+    text-align: center;
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+}
+
+.realisation2 {
+    text-align: center;
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+}
+.icon{
+}
+.cts{
+    width: 240px;
+    height: 35px;
+}
+.contact2{
+    width: 240px;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    color: rgb(42, 177, 93);
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    font-family: sans-serif;
+    
+}
